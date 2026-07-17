@@ -44,7 +44,7 @@ graph TD
         Stopwords -->|Frequency Counter| FrequencyChart[Plotly Frequency Bar Chart]
     end
     
-    Clean Tokens -->|Article Context| Core[LangChain Expression Chain]
+    Stopwords -->|Article Context| Core[LangChain Expression Chain]
     
     subgraph LangChain & Gemini Cognitive Core
         Core -->|Pydantic Parsing| Summarizer[Abstractive Summarizer]
