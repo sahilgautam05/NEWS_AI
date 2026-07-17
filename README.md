@@ -3,6 +3,8 @@
 > **An Intelligent NLP & LLM-Powered News Analysis Engine**  
 > Built with Streamlit, LangChain Expression Language (LCEL), and Google Gemini 3.5 Models.
 
+🌐 **Live Demo**: [newsai-aixbeggz6jnydos27ozjzp.streamlit.app](https://newsai-aixbeggz6jnydos27ozjzp.streamlit.app/)
+
 ---
 
 ## ⚡ Core Features
